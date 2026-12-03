@@ -16,7 +16,7 @@
 } 
 
 .cell {
-  border: 1px solid gray;
+  border: 1px solid #393939;
   width: 100px;
   height: 100px;
 }
