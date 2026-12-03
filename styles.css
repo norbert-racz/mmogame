@@ -1,3 +1,12 @@
+.container {
+  display: flex;
+  width: 810px;
+  height: 810px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
 .cell {
   border: 1px solid gray;
   width: 100px;
