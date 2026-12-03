@@ -1,12 +1,20 @@
 .container {
   display: flex;
-  width: 820px;
-  height: 810px;
   align-items: center;
   justify-content: center;
+}
+
+.page {
+  width: 100vw;
+  height: 100vh;
+}
+
+.game-area {
+  width: 820px;
+  height: 810px;
   flex-wrap: wrap;
   border: 1px solid gray;
-}
+} 
 
 .cell {
   border: 1px solid gray;
